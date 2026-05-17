@@ -29,7 +29,7 @@ sudo systemctl enable docker
 Luego clonas el repo y lo corres:
 
 ```bash
-git clone https://github.com/Felipec04/examen3-servicio-web.git
+git clone https://github.com/Felipec04/examen3-servivio-web.git
 cd examen3-servicio-web
 bash deploy.sh
 ```
