@@ -49,7 +49,3 @@ docker run -d -p 80:80 --name mi-servicio --restart always servicio-web
 docker ps
 ```
 
-
-
-
-Si aparece el contenedor corriendo, abres el navegador y vas a:
